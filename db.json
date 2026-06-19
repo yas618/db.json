@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "grupo": "A",
+    "selecao": "Brasil",
+    "bandeira": "https://flagcdn.com/w320/br.png"
+  },
+  {
+    "id": "2",
+    "grupo": "A",
+    "selecao": "Argentina",
+    "bandeira": "https://flagcdn.com/w320/ar.png"
+  },
+  {
+    "id": "3",
+    "grupo": "B",
+    "selecao": "França",
+    "bandeira": "https://flagcdn.com/w320/fr.png"
+  },
+  {
+    "id": "4",
+    "grupo": "B",
+    "selecao": "Portugal",
+    "bandeira": "https://flagcdn.com/w320/pt.png"
+  },
+  {
+    "id": "5",
+    "grupo": "C",
+    "selecao": "Espanha",
+    "bandeira": "https://flagcdn.com/w320/es.png"
+  },
+  {
+    "id": "6",
+    "grupo": "C",
+    "selecao": "Alemanha",
+    "bandeira": "https://flagcdn.com/w320/de.png"
+  },
+  {
+    "id": "7",
+    "grupo": "D",
+    "selecao": "Inglaterra",
+    "bandeira": "https://flagcdn.com/w320/gb-eng.png"
+  },
+  {
+    "id": "8",
+    "grupo": "D",
+    "selecao": "Uruguai",
+    "bandeira": "https://flagcdn.com/w320/uy.png"
+  }
+]
